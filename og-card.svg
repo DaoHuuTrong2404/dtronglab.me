@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F7F5EF"/>
+  <line x1="72" y1="92" x2="1128" y2="92" stroke="#D8D3C6" stroke-width="2"/>
+  <line x1="72" y1="538" x2="1128" y2="538" stroke="#D8D3C6" stroke-width="2"/>
+  <rect x="72" y="138" width="44" height="44" rx="9" fill="#F7F5EF" stroke="#161614" stroke-width="2.5"/>
+  <path d="M84 148H93C99 148 103 152.2 103 160C103 167.8 99 172 93 172H84V148Z" fill="none" stroke="#161614" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="92.5" cy="160" r="3" fill="#0C5954"/>
+  <text x="132" y="168" font-family="IBM Plex Sans, Arial, sans-serif" font-size="28" font-weight="600" fill="#161614">DTrong Lab</text>
+  <text x="72" y="302" font-family="Georgia, Times New Roman, serif" font-size="66" fill="#161614">Deterministic AI systems</text>
+  <text x="72" y="378" font-family="Georgia, Times New Roman, serif" font-size="66" fill="#161614">and reproducible ML.</text>
+  <text x="72" y="452" font-family="IBM Plex Sans, Arial, sans-serif" font-size="26" fill="#525049">Dao Huu Trong · Can Tho, Vietnam · Open-source agent security, fixed-point RTOS &amp; ML</text>
+  <text x="72" y="582" font-family="IBM Plex Mono, Consolas, monospace" font-size="22" fill="#0C5954">dtronglab.me · contact@dtronglab.me</text>
+</svg>

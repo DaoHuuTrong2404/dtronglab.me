@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DTrong Lab — Deterministic AI Systems &amp; Reproducible ML</title>
+  <meta name="description" content="DTrong Lab is an independent applied AI and systems research lab founded by Dao Huu Trong in Can Tho, Vietnam. Building verification-first agents, fixed-point runtimes, and open-source ML evaluation pipelines.">
+  <meta name="theme-color" content="#F7F5EF">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="canonical" href="https://dtronglab.me/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DTrong Lab — Deterministic AI Systems &amp; Reproducible ML">
+  <meta property="og:description" content="Independent applied AI and systems lab by Dao Huu Trong (Can Tho University). Open-source agent security, fixed-point TinyML, legacy VM compilers, and competitive ML.">
+  <meta property="og:url" content="https://dtronglab.me/">
+  <meta property="og:image" content="https://dtronglab.me/og-card.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DTrong Lab — Deterministic AI Systems &amp; Reproducible ML">
+  <meta name="twitter:description" content="Verification-first AI agents, fixed-point runtimes, and reproducible ML pipelines from Can Tho, Vietnam.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="DTrong Lab home">
+        <svg class="brand-mark" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="4" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M7.5 7.5H11.5C14.2 7.5 16 9.3 16 12C16 14.7 14.2 16.5 11.5 16.5H7.5V7.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          <circle cx="11.4" cy="12" r="1.4" fill="#0C5954"/>
+        </svg>
+        <span class="brand-name">DTrong Lab</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#systems">Systems</a>
+        <a href="#benchmarks">Benchmarks</a>
+        <a href="#principles">Approach</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero shell">
+      <div class="hero-copy">
+        <h1>Deterministic AI systems and reproducible ML, built in Can Tho.</h1>
+        <p class="hero-lead">DTrong Lab is an independent applied AI and systems lab led by Dao Huu Trong, an Artificial Intelligence undergraduate at Can Tho University. We build verification-first agent tooling, fixed-point embedded runtimes, and leak-free machine learning pipelines shipped in the open.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#systems">
+            <span>Explore shipped systems</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3.5 8H12.5M8.5 4L12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <button class="btn-copy" type="button" data-copy="contact@dtronglab.me" aria-label="Copy contact@dtronglab.me">
+            <span class="mono">contact@dtronglab.me</span>
+            <span class="copy-state" aria-live="polite">Copy</span>
+          </button>
+        </div>
+      </div>
+
+      <aside class="lab-facts" aria-label="Lab profile">
+        <dl>
+          <div>
+            <dt>Founder</dt>
+            <dd>Dao Huu Trong (CTU AI, K52)</dd>
+          </div>
+          <div>
+            <dt>Location</dt>
+            <dd>Can Tho, Vietnam</dd>
+          </div>
+          <div>
+            <dt>Status</dt>
+            <dd>Independent, pre-revenue, bootstrapped</dd>
+          </div>
+          <div>
+            <dt>Open Source</dt>
+            <dd><span class="mono">36</span> public repositories (MIT / Apache-2.0)</dd>
+          </div>
+          <div>
+            <dt>Hackathons</dt>
+            <dd><span class="mono">7/7</span> Devpost submissions live (Nov 2026)</dd>
+          </div>
+          <div>
+            <dt>Domain</dt>
+            <dd><span class="mono">dtronglab.me</span></dd>
+          </div>
+        </dl>
+      </aside>
+    </section>
+
+    <section id="systems" class="section shell">
+      <div class="section-head">
+        <h2>Shipped Systems</h2>
+        <p class="section-note">Select a row to inspect architecture details, verification evidence, and source links.</p>
+      </div>
+
+      <div class="ledger" role="list">
+        <article class="ledger-item" role="listitem">
+          <button class="ledger-trigger" type="button" aria-expanded="true" aria-controls="panel-agentgate">
+            <span class="ledger-name">AgentGate</span>
+            <span class="ledger-summary">Ed25519-signed agent action manifests &amp; prompt-injection firewall</span>
+            <span class="ledger-stack mono">JavaScript · WebMCP</span>
+            <svg class="ledger-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="ledger-panel" id="panel-agentgate">
+            <p>Turns static or dynamic websites into cryptographically verifiable Open Agentic Web endpoints conforming to MVP Profile 0.3. Pairs RFC 8785 canonical Ed25519 manifest signatures with replay-resistant invocation envelopes, private <span class="mono">sly_data</span> DLP guards, and a W3C WebMCP bridge.</p>
+            <div class="ledger-links">
+              <a href="https://github.com/DaoHuuTrong2404/agentgate-agentic-web" target="_blank" rel="noopener noreferrer">Source repository</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="ledger-item" role="listitem">
+          <button class="ledger-trigger" type="button" aria-expanded="false" aria-controls="panel-urbanpulse">
+            <span class="ledger-name">UrbanPulse-3B</span>
+            <span class="ledger-summary">Open-weight municipal energy advisory RAG (Apache-2.0)</span>
+            <span class="ledger-stack mono">Python · SmolLM3-3B</span>
+            <svg class="ledger-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="ledger-panel" id="panel-urbanpulse" hidden>
+            <p>Built for the IEEE Humanitarian Technologies &amp; UNDP GenAI for Good Challenge: Cities Edition. Combines a single <span class="mono">3.08B</span> generative model (<span class="mono">SmolLM3-3B</span>) with <span class="mono">bge-reranker-v2-m3</span>, hybrid BM25 + dense retrieval, deterministic payback calculations, and explicit citation abstention.</p>
+            <div class="ledger-links">
+              <a href="https://github.com/DaoHuuTrong2404/urbanpulse-3b-genai-for-good-r14-1" target="_blank" rel="noopener noreferrer">Release r14.1 repository</a>
+              <a href="https://github.com/DaoHuuTrong2404/zindi-urbanpulse-aeroguard" target="_blank" rel="noopener noreferrer">GENIE-UrbanPulse &amp; AeroGuard</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="ledger-item" role="listitem">
+          <button class="ledger-trigger" type="button" aria-expanded="false" aria-controls="panel-necrobol">
+            <span class="ledger-name">NecroBOL</span>
+            <span class="ledger-summary">COBOL-85 fixed-point resurrection VM &amp; EARS spec compiler</span>
+            <span class="ledger-stack mono">Python · ES2022</span>
+            <svg class="ledger-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="ledger-panel" id="panel-necrobol" hidden>
+            <p>Executes 1985 mainframe COBOL-85 logic on an exact <span class="mono">Decimal</span> / <span class="mono">BigInt</span> VM with IBM Code Page 037 EBCDIC, BCD COMP-3 packed decimal, and IBM 029 punch card inspection. Compiles control/data flow straight into formal EARS specifications and modern Python with <span class="mono">17/17</span> tests and <span class="mono">196/196</span> parity vectors.</p>
+            <div class="ledger-links">
+              <a href="https://daohuutrong2404.github.io/necrobol-kiroween/" target="_blank" rel="noopener noreferrer">Live CRT demo</a>
+              <a href="https://github.com/DaoHuuTrong2404/necrobol-kiroween" target="_blank" rel="noopener noreferrer">Source repository</a>
+              <a href="https://devpost.com/software/necrobol" target="_blank" rel="noopener noreferrer">Devpost entry</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="ledger-item" role="listitem">
+          <button class="ledger-trigger" type="button" aria-expanded="false" aria-controls="panel-qnx">
+            <span class="ledger-name">QNX-PulseRT</span>
+            <span class="ledger-summary">Zero-allocation Q1.15 TinyML pipeline &amp; RTA workstation</span>
+            <span class="ledger-stack mono">C++ · QNX 8.0 · Python</span>
+            <svg class="ledger-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="ledger-panel" id="panel-qnx" hidden>
+            <p>Host workstation and native Neutrino IPC telemetry design using fixed binary packets, CRC-16 CCITT checks, and exact Q1.15 integer MLP inference with zero runtime heap allocation. Includes a fixed-point Response-Time Analysis auditor for QNX Priority Inheritance scheduling (browser UI simulates host execution).</p>
+            <div class="ledger-links">
+              <a href="https://daohuutrong2404.github.io/qnx-pulsert-iot-ml/" target="_blank" rel="noopener noreferrer">Live workstation</a>
+              <a href="https://github.com/DaoHuuTrong2404/qnx-pulsert-iot-ml" target="_blank" rel="noopener noreferrer">Source repository</a>
+              <a href="https://devpost.com/software/qnx-pulsert" target="_blank" rel="noopener noreferrer">Devpost entry</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="ledger-item" role="listitem">
+          <button class="ledger-trigger" type="button" aria-expanded="false" aria-controls="panel-edgemesh">
+            <span class="ledger-name">EdgeMesh Hybrid Copilot</span>
+            <span class="ledger-summary">Pre-egress PII/Luhn firewall &amp; on-device/cloud AI router</span>
+            <span class="ledger-stack mono">TypeScript · Vite</span>
+            <svg class="ledger-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="ledger-panel" id="panel-edgemesh" hidden>
+            <p>Scans prompts client-side for API keys, SSNs, medical record IDs, emails, phones, and Luhn-valid payment PANs before routing between local Chrome Gemini Nano (<span class="mono">ONLY_ON_DEVICE</span> fail-closed when sensitive or offline) and redacted cloud escalation via Firebase AI Logic.</p>
+            <div class="ledger-links">
+              <a href="https://daohuutrong2404.github.io/edgemesh-hybrid-ai/" target="_blank" rel="noopener noreferrer">Live app</a>
+              <a href="https://github.com/DaoHuuTrong2404/edgemesh-hybrid-ai" target="_blank" rel="noopener noreferrer">Source repository</a>
+              <a href="https://devpost.com/software/edgemesh-hybrid-copilot" target="_blank" rel="noopener noreferrer">Devpost entry</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="ledger-item" role="listitem">
+          <button class="ledger-trigger" type="button" aria-expanded="false" aria-controls="panel-contextgraph">
+            <span class="ledger-name">ContextGraph Guard</span>
+            <span class="ledger-summary">Dual-app Atlassian Forge PR blast-radius risk gate</span>
+            <span class="ledger-stack mono">TypeScript · Forge</span>
+            <svg class="ledger-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="ledger-panel" id="panel-contextgraph" hidden>
+            <p>Built for Codegeist 2026. Connects Jira issues, Confluence ADRs, Teamwork Graph ownership edges, and Bitbucket Cloud PR diffs into a deterministic <span class="mono">0–100</span> blast-radius risk score and <span class="mono">PASS / WARN / BLOCK</span> merge gate inside isolated workspace and site Forge apps.</p>
+            <div class="ledger-links">
+              <a href="https://github.com/DaoHuuTrong2404/contextgraph-guard" target="_blank" rel="noopener noreferrer">Source repository</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="benchmarks" class="section shell">
+      <div class="section-head">
+        <h2>Competitive ML &amp; Optimization</h2>
+        <p class="section-note">Public leaderboard snapshots verified on <span class="mono">2026-11-27</span> (ongoing tracks finalize on private test sets).</p>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th scope="col">Competition</th>
+              <th scope="col">Standing</th>
+              <th scope="col">Metric</th>
+              <th scope="col">Method</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <a href="https://github.com/DaoHuuTrong2404/wild-features-speech-literacy" target="_blank" rel="noopener noreferrer">DrivenData (MIT) — Where the Wild Features Are</a>
+              </td>
+              <td class="mono">#6 global (peak #4)</td>
+              <td class="mono">0.4052</td>
+              <td>Leak-free GroupKFold acoustic pipelines (WavLM, Whisper, Wav2Vec2) across 24,518 child-speech clips.</td>
+            </tr>
+            <tr>
+              <td>Kaggle — Google Verifiable Quantum Circuit Compilation</td>
+              <td class="mono">#364 / 3,776 (Top 9.64%)</td>
+              <td class="mono">33.25700</td>
+              <td>Gate-count synthesis reduction across 12 unitaries with <span class="mono">0 / 409,600</span> verifier errors.</td>
+            </tr>
+            <tr>
+              <td>Zindi — TelcoRetrieve</td>
+              <td class="mono">#14 / 210 (#6 eligible)</td>
+              <td class="mono">0.978035</td>
+              <td>Deterministic telco retrieval achieving 100/100 accuracy and 92.68% token efficiency.</td>
+            </tr>
+            <tr>
+              <td>
+                <a href="https://github.com/DaoHuuTrong2404/urbanpulse-3b-genai-for-good-r14-1" target="_blank" rel="noopener noreferrer">Zindi × IEEE × UNDP — GenAI for Good Cities</a>
+              </td>
+              <td class="mono">#15 / 709+ (public)</td>
+              <td class="mono">0.911102</td>
+              <td>Open-weight municipal retrofit RAG with hybrid BM25 + dense RRF; <span class="mono">r14.1</span> Apache-2.0 release published.</td>
+            </tr>
+            <tr>
+              <td>Zindi — AMD Physical AI Safety</td>
+              <td class="mono">#51</td>
+              <td class="mono">0.831646</td>
+              <td>Multi-modal safety classification with strict out-of-fold cross-validation.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="principles" class="section shell principles">
+      <div class="principles-intro">
+        <h2>Engineering approach</h2>
+        <p>Every project released under DTrong Lab optimizes for reproducible verification over flashy demos. Before claiming a model, firewall, or agent workflow works, we lock down exact baselines, failure modes, and deterministic tests.</p>
+      </div>
+      <div class="principles-list">
+        <div>
+          <h3>Fail-closed boundaries</h3>
+          <p>Agent manifests, PII egress checks, and tool invocations deny by default when signatures fail, offline runtimes are absent, or schema drift occurs.</p>
+        </div>
+        <div>
+          <h3>Leak-free evaluation</h3>
+          <p>Speaker-grouped splits, fixed-point arithmetic parity vectors, and pre-registered ensembling guard against silent leaderboard overfitting.</p>
+        </div>
+        <div>
+          <h3>Lightweight, open artifacts</h3>
+          <p>Static frontends, zero-dependency protocol SDKs, and documented Apache-2.0 / MIT repositories let teams inspect and run the work directly.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer shell">
+    <div class="footer-grid">
+      <div>
+        <h2>Get in touch</h2>
+        <p class="footer-copy">Open to developer tool collaborations, research evaluations, and student community workshops in Vietnam.</p>
+        <p class="footer-email"><a class="mono" href="mailto:contact@dtronglab.me">contact@dtronglab.me</a></p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="https://github.com/DaoHuuTrong2404" target="_blank" rel="noopener noreferrer">GitHub (@DaoHuuTrong2404)</a></li>
+        <li><a href="https://www.linkedin.com/in/tr%E1%BB%8Dng-h%E1%BB%AFu-00abb8449/" target="_blank" rel="noopener noreferrer">LinkedIn (Dao Huu Trong)</a></li>
+        <li><a href="https://www.kaggle.com/daohuutrong2404" target="_blank" rel="noopener noreferrer">Kaggle (daohuutrong2404)</a></li>
+        <li><a href="https://devpost.com/DaoHuuTrong2404" target="_blank" rel="noopener noreferrer">Devpost (DaoHuuTrong2404)</a></li>
+        <li><a href="https://daohuutrong2404.github.io/" target="_blank" rel="noopener noreferrer">Interactive 3D portfolio</a></li>
+      </ul>
+    </div>
+    <div class="footer-meta">
+      <span>DTrong Lab · Founded 2026 by Dao Huu Trong · Can Tho, Vietnam</span>
+      <span class="mono">dtronglab.me</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const triggers = document.querySelectorAll('.ledger-trigger');
+      triggers.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const expanded = btn.getAttribute('aria-expanded') === 'true';
+          const panel = document.getElementById(btn.getAttribute('aria-controls'));
+          btn.setAttribute('aria-expanded', String(!expanded));
+          if (panel) panel.hidden = expanded;
+        });
+      });
+
+      const copyBtn = document.querySelector('[data-copy]');
+      if (copyBtn) {
+        const stateEl = copyBtn.querySelector('.copy-state');
+        let timer = null;
+        copyBtn.addEventListener('click', async () => {
+          const text = copyBtn.getAttribute('data-copy');
+          try {
+            await navigator.clipboard.writeText(text);
+            stateEl.textContent = 'Copied';
+            copyBtn.dataset.copied = 'true';
+          } catch {
+            stateEl.textContent = 'Select & copy';
+          }
+          if (timer) clearTimeout(timer);
+          timer = setTimeout(() => {
+            stateEl.textContent = 'Copy';
+            delete copyBtn.dataset.copied;
+          }, 2000);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
