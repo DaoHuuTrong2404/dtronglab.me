@@ -29,6 +29,7 @@ html {
 	font-size: 15px;
 	line-height: 1.62;
 	scroll-behavior: smooth;
+	overflow-x: clip;
 }
 
 body {
@@ -37,6 +38,7 @@ body {
 	color: var(--ink);
 	font-weight: 400;
 	-webkit-font-smoothing: antialiased;
+	overflow-x: clip;
 }
 
 a {
@@ -139,6 +141,12 @@ a:hover {
 .lang-btn[aria-pressed="true"] {
 	background: var(--accent);
 	color: #f7f5ef;
+}
+
+.hero > *,
+.projects-grid > *,
+.skills-grid > * {
+	min-width: 0;
 }
 
 .hero {
@@ -522,7 +530,7 @@ a:hover {
 @media (max-width: 820px) {
 	.hero,
 	.projects-grid {
-		grid-template-columns: 1fr;
+		grid-template-columns: minmax(0, 1fr);
 	}
 
 	.site-nav {
@@ -533,6 +541,15 @@ a:hover {
 @media (max-width: 520px) {
 	.shell {
 		width: min(1040px, calc(100% - 1.35rem));
+	}
+
+	.btn-copy {
+		max-width: 100%;
+		flex-wrap: wrap;
+	}
+
+	.btn-copy .mono {
+		word-break: break-all;
 	}
 
 	.facts-card dl > div {
