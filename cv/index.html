@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="only light">
+  <title>Đào Hữu Trọng — CV &amp; Portfolio | AI, Agentic Systems &amp; Automation</title>
+  <meta name="description" content="CV và Portfolio của Đào Hữu Trọng (Đại học Cần Thơ) — AI/ML, Agentic Systems, Hybrid RAG và Python/TypeScript Automation.">
+  <meta name="theme-color" content="#F7F5EF">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="https://dtronglab.me/">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="4" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M7.5 7.5H11.5C14.2 7.5 16 9.3 16 12C16 14.7 14.2 16.5 11.5 16.5H7.5V7.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          <circle cx="11.4" cy="12" r="1.4" fill="#0C5954"/>
+        </svg>
+        <span>DTrong Lab</span>
+      </a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#skills" data-i18n="nav_skills">Kỹ năng</a>
+          <a href="#projects" data-i18n="nav_projects">Dự án</a>
+          <a href="#results" data-i18n="nav_results">Thành tích</a>
+          <a href="#education" data-i18n="nav_edu">Học vấn</a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn" type="button" data-lang-btn="vi" aria-pressed="true">VI</button>
+          <button class="lang-btn" type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero shell">
+      <div>
+        <p class="eyebrow" data-i18n="eyebrow">Hồ sơ ứng tuyển · Remote Việt Nam &amp; Quốc tế</p>
+        <h1 data-i18n="name">Đào Hữu Trọng</h1>
+        <p class="hero-sub" data-i18n="role">Sinh viên Trí tuệ Nhân tạo (CTU, K52) · AI/ML, Agentic Systems &amp; Automation</p>
+        <p class="hero-lead" data-i18n="lead">Xây dựng hệ thống AI có kiểm chứng thực nghiệm, pipeline Hybrid RAG chống bịa thông tin, tường lửa bảo mật cho tác tử AI và công cụ tự động hóa Python/TypeScript. Duy trì 36+ kho mã nguồn mở (MIT / Apache-2.0) cùng thứ hạng quốc tế trên DrivenData, Kaggle, Zindi và Diagrid.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="CV_DaoHuuTrong_VI_ATS.pdf" download>
+            <span data-i18n="dl_vi">Tải CV (VI PDF)</span>
+          </a>
+          <a class="btn btn-secondary" href="CV_DaoHuuTrong_EN_ATS.pdf" download>
+            <span data-i18n="dl_en">Tải CV (EN PDF)</span>
+          </a>
+          <button class="btn btn-secondary btn-copy" type="button" id="copy-email" data-copy="huutrong748@gmail.com">
+            <span class="mono">huutrong748@gmail.com</span>
+            <span id="copy-label" data-i18n="copy">Sao chép</span>
+          </button>
+        </div>
+      </div>
+
+      <aside class="facts-card" aria-label="Thông tin tóm tắt">
+        <dl>
+          <div>
+            <dt data-i18n="fact_loc_k">Địa điểm</dt>
+            <dd data-i18n="fact_loc_v">Cần Thơ, Việt Nam (Remote)</dd>
+          </div>
+          <div>
+            <dt data-i18n="fact_edu_k">Trường</dt>
+            <dd data-i18n="fact_edu_v">Đại học Cần Thơ · AI K52</dd>
+          </div>
+          <div>
+            <dt data-i18n="fact_os_k">Mã nguồn mở</dt>
+            <dd><span class="mono">36+</span> repo (MIT / Apache-2.0)</dd>
+          </div>
+          <div>
+            <dt data-i18n="fact_hack_k">Hackathons</dt>
+            <dd><span class="mono">7/7</span> Devpost live (11/2026)</dd>
+          </div>
+          <div>
+            <dt>GitHub</dt>
+            <dd><a href="https://github.com/DaoHuuTrong2404" target="_blank" rel="noopener noreferrer">@DaoHuuTrong2404</a></dd>
+          </div>
+          <div>
+            <dt>LinkedIn</dt>
+            <dd><a href="https://www.linkedin.com/in/daohuutrong2404/" target="_blank" rel="noopener noreferrer">/in/daohuutrong2404</a></dd>
+          </div>
+          <div>
+            <dt>Lab</dt>
+            <dd><a href="https://dtronglab.me/" target="_blank" rel="noopener noreferrer">dtronglab.me</a></dd>
+          </div>
+        </dl>
+      </aside>
+    </section>
+
+    <section id="skills" class="section shell">
+      <div class="section-head">
+        <h2 data-i18n="skills_h">Kỹ năng kỹ thuật</h2>
+        <p class="section-note" data-i18n="skills_n">Tập trung vào các công nghệ đã có mã nguồn và kiểm chứng chạy thực tế.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3 data-i18n="sk1_t">Ngôn ngữ lập trình</h3>
+          <p>Python, TypeScript, JavaScript (Node.js / ES2022), C++17, Kotlin, SQL</p>
+        </div>
+        <div class="skill-box">
+          <h3 data-i18n="sk2_t">AI / ML &amp; Agentic Systems</h3>
+          <p>PyTorch, Transformers, LightGBM, CatBoost, scikit-learn, WavLM, Whisper, Wav2Vec2, Hybrid RAG (BM25 + Dense + RRF), bge-reranker-v2-m3, MCP, Dapr / Diagrid</p>
+        </div>
+        <div class="skill-box">
+          <h3 data-i18n="sk3_t">Web, Tự động hóa &amp; Dữ liệu</h3>
+          <p>Vite, Flask, RESTful API, Web Scraping / HTTP Automation, SQLite, ETL &amp; Schema Mapping, GitHub Actions / Pages, Docker</p>
+        </div>
+        <div class="skill-box">
+          <h3 data-i18n="sk4_t">Kiểm chứng &amp; Bảo mật</h3>
+          <p>GroupKFold / Out-of-Fold Calibration, Deterministic Test Oracles, Ed25519 / RFC 8785, CI/CD, Git</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section shell">
+      <div class="section-head">
+        <h2 data-i18n="proj_h">Dự án tiêu biểu</h2>
+        <p class="section-note" data-i18n="proj_n">8 dự án công khai chọn lọc kèm mã nguồn và bản demo trực tuyến.</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Lọc dự án">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true" data-i18n="f_all">Tất cả (8)</button>
+        <button class="chip" type="button" data-filter="ai" aria-pressed="false" data-i18n="f_ai">AI &amp; RAG</button>
+        <button class="chip" type="button" data-filter="security" aria-pressed="false" data-i18n="f_sec">Agent Security</button>
+        <button class="chip" type="button" data-filter="systems" aria-pressed="false" data-i18n="f_sys">Systems &amp; RTOS</button>
+        <button class="chip" type="button" data-filter="automation" aria-pressed="false" data-i18n="f_auto">Automation &amp; Web</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="security">
+          <div>
+            <div class="project-top">
+              <h3>AgentGate</h3>
+              <span class="project-cat">Agent Security</span>
+            </div>
+            <p class="project-desc" data-i18n="p1_d">Chuyển website thành endpoint Agentic Web MVP 0.3 với manifest ký số Ed25519 (RFC 8785), lọc prompt-injection/replay, DLP guard (sly_data) và cầu nối W3C WebMCP.</p>
+            <p class="project-stack mono">JavaScript · Node.js · Ed25519 · WebMCP · MIT</p>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/DaoHuuTrong2404/agentgate-agentic-web" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://daohuutrong2404.github.io/agentgate-agentic-web/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ai">
+          <div>
+            <div class="project-top">
+              <h3>UrbanPulse-3B</h3>
+              <span class="project-cat">AI &amp; RAG</span>
+            </div>
+            <p class="project-desc" data-i18n="p2_d">Hệ thống RAG tư vấn năng lượng đô thị (≤3B open-weights) cho IEEE × UNDP GenAI for Good Cities: tìm kiếm lai BM25 + dense RRF, tính hoàn vốn xác định và citation abstention.</p>
+            <p class="project-stack mono">Python · SmolLM3-3B · BM25/RRF · Apache-2.0</p>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/DaoHuuTrong2404/urbanpulse-3b-genai-for-good-r14-1" target="_blank" rel="noopener noreferrer">GitHub (r14.1)</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="security ai">
+          <div>
+            <div class="project-top">
+              <h3>EdgeMesh Hybrid Copilot</h3>
+              <span class="project-cat">Agent Security</span>
+            </div>
+            <p class="project-desc" data-i18n="p3_d">Tường lửa lọc PII/Luhn phía client trước khi gửi prompt: khóa cứng chế độ nội bộ (Chrome Gemini Nano) khi nhạy cảm hoặc mất mạng, chỉ ẩn danh và định tuyến truy vấn khó lên cloud.</p>
+            <p class="project-stack mono">TypeScript · Vite · Firebase AI Logic · Apache-2.0</p>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/DaoHuuTrong2404/edgemesh-hybrid-ai" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://daohuutrong2404.github.io/edgemesh-hybrid-ai/" target="_blank" rel="noopener noreferrer">Live App</a>
+            <a href="https://devpost.com/software/edgemesh-hybrid-copilot" target="_blank" rel="noopener noreferrer">Devpost</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="security automation">
+          <div>
+            <div class="project-top">
+              <h3>ContextGraph Guard</h3>
+              <span class="project-cat">Automation &amp; Web</span>
+            </div>
+            <p class="project-desc" data-i18n="p4_d">Ứng dụng Atlassian Forge &amp; Rovo Agent (Codegeist 2026) nối Jira, Confluence ADR, Teamwork Graph và diff Bitbucket Cloud thành điểm rủi ro PR 0–100 (PASS / WARN / BLOCK).</p>
+            <p class="project-stack mono">TypeScript · Atlassian Forge · MCP · MIT</p>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/DaoHuuTrong2404/contextgraph-guard" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="systems ai">
+          <div>
+            <div class="project-top">
+              <h3>QNX-PulseRT</h3>
+              <span class="project-cat">Systems &amp; RTOS</span>
+            </div>
+            <p class="project-desc" data-i18n="p5_d">Bộ phát hiện bất thường TinyML MLP số nguyên Q1.15 không cấp phát heap, gói tin CRC-16 CCITT và bộ kiểm toán RTA (đã kiểm chứng trên mô phỏng POSIX host; phần cứng QNX gốc chưa kiểm chứng trực tiếp).</p>
+            <p class="project-stack mono">C++17 · QNX 8.0 · Python · MIT</p>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/DaoHuuTrong2404/qnx-pulsert-iot-ml" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://daohuutrong2404.github.io/qnx-pulsert-iot-ml/" target="_blank" rel="noopener noreferrer">Live UI</a>
+            <a href="https://devpost.com/software/qnx-pulsert" target="_blank" rel="noopener noreferrer">Devpost</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="systems">
+          <div>
+            <div class="project-top">
+              <h3>NecroBOL</h3>
+              <span class="project-cat">Systems &amp; RTOS</span>
+            </div>
+            <p class="project-desc" data-i18n="p6_d">Máy ảo COBOL-85 số học chính xác Decimal/BigInt (EBCDIC CP037, COMP-3), biên dịch luồng điều khiển sang đặc tả EARS và Python với 17/17 test và 196/196 parity vectors.</p>
+            <p class="project-stack mono">Python · ES2022 · Decimal/BigInt</p>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/DaoHuuTrong2404/necrobol-kiroween" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://daohuutrong2404.github.io/necrobol-kiroween/" target="_blank" rel="noopener noreferrer">Live CRT Demo</a>
+            <a href="https://devpost.com/software/necrobol" target="_blank" rel="noopener noreferrer">Devpost</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="automation">
+          <div>
+            <div class="project-top">
+              <h3>AI Agent Skills Hub</h3>
+              <span class="project-cat">Automation &amp; Web</span>
+            </div>
+            <p class="project-desc" data-i18n="p7_d">Kho tổng hợp 87 agent skills (chuẩn SKILL.md) về AI Engineering, TDD, kiểm thử và phân tích dữ liệu, kèm hướng dẫn tiếng Việt và công cụ cài đặt 1 lệnh.</p>
+            <p class="project-stack mono">JavaScript · SKILL.md · MCP</p>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/DaoHuuTrong2404/ai-agent-skills" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="automation ai">
+          <div>
+            <div class="project-top">
+              <h3>Wild Features Speech Literacy</h3>
+              <span class="project-cat">AI &amp; RAG</span>
+            </div>
+            <p class="project-desc" data-i18n="p8_d">Pipeline học máy âm học chống rò rỉ GroupKFold (WavLM, Whisper, Wav2Vec2) trên 24.518 mẫu giọng nói trẻ em cho bài toán đánh giá độ trôi chảy (DrivenData / MIT).</p>
+            <p class="project-stack mono">Python · PyTorch · WavLM · Whisper</p>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/DaoHuuTrong2404/wild-features-speech-literacy" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="results" class="section shell">
+      <div class="section-head">
+        <h2 data-i18n="res_h">Thành tích AI/ML &amp; Chương trình</h2>
+        <p class="section-note" data-i18n="res_n">Các cuộc thi đang diễn ra ghi nhận theo bảng công khai ngày 27/11/2026.</p>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th data-i18n="th_ev">Cuộc thi / Chương trình</th>
+              <th data-i18n="th_st">Thứ hạng / Kết quả</th>
+              <th data-i18n="th_sc">Điểm</th>
+              <th data-i18n="th_nt">Ghi chú kỹ thuật</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://github.com/diagrid-labs/advent-of-workflow-leaderboard" target="_blank" rel="noopener noreferrer">Diagrid Advent of Workflow 2026</a></td>
+              <td class="standing-col mono">#1 Tied (12/12)</td>
+              <td class="mono">12/12 Catalyst</td>
+              <td data-i18n="r1_n">Durable workflows với Dapr &amp; Diagrid (12/2026).</td>
+            </tr>
+            <tr>
+              <td>Youth Digital Citizen Challenge (YDCC 2026)</td>
+              <td class="standing-col" data-i18n="r2_s">Được tuyển chọn</td>
+              <td class="mono">Tech Track</td>
+              <td data-i18n="r2_n">Online Bootcamp (12/2026).</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/DaoHuuTrong2404/wild-features-speech-literacy" target="_blank" rel="noopener noreferrer">DrivenData (MIT) — Wild Features</a></td>
+              <td class="standing-col mono">#6 Global (Peak #4)</td>
+              <td class="mono">0.4052</td>
+              <td data-i18n="r3_n">GroupKFold WavLM / Whisper / Wav2Vec2 (24.518 mẫu).</td>
+            </tr>
+            <tr>
+              <td>Kaggle — Google Verifiable Quantum Compilation</td>
+              <td class="standing-col mono">#364 / 3,776 (Top 9.64%)</td>
+              <td class="mono">33.25700</td>
+              <td data-i18n="r4_n">0 / 409.600 lỗi kiểm chứng 4-salt.</td>
+            </tr>
+            <tr>
+              <td>Zindi — TelcoRetrieve</td>
+              <td class="standing-col mono">#14 / 210 (#6 eligible)</td>
+              <td class="mono">0.978035</td>
+              <td data-i18n="r5_n">100/100 độ chính xác, 92,68% hiệu quả token.</td>
+            </tr>
+            <tr>
+              <td>Zindi × IEEE × UNDP — GenAI for Good Cities</td>
+              <td class="standing-col mono">#15 / 709+</td>
+              <td class="mono">0.911102</td>
+              <td data-i18n="r6_n">UrbanPulse-3B hybrid RAG &amp; citation abstention.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="education" class="section shell">
+      <div class="section-head">
+        <h2 data-i18n="edu_h">Học vấn</h2>
+      </div>
+      <div class="edu-card">
+        <div>
+          <h3 data-i18n="edu_title">Đại học Cần Thơ (Can Tho University — CTU)</h3>
+          <p data-i18n="edu_desc">Cử nhân Trí tuệ Nhân tạo (Khóa K52) · Cần Thơ, Việt Nam · Sáng lập DTrong Lab (dtronglab.me)</p>
+        </div>
+        <div class="mono" style="color: var(--accent); font-size: 0.88rem;" data-i18n="edu_status">Đang theo học · Sẵn sàng Remote</div>
+      </div>
+      <p class="fine-note" data-i18n="contact_note">Số điện thoại cá nhân được cung cấp riêng qua email hoặc LinkedIn khi trao đổi phỏng vấn. Liên hệ công việc: contact@dtronglab.me · huutrong748@gmail.com.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <div class="footer-inner">
+      <span>© 2026 Đào Hữu Trọng (DTrong Lab)</span>
+      <div class="footer-links">
+        <a href="https://dtronglab.me/" target="_blank" rel="noopener noreferrer">dtronglab.me</a>
+        <a href="https://github.com/DaoHuuTrong2404" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/daohuutrong2404/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.kaggle.com/daohuutrong2404" target="_blank" rel="noopener noreferrer">Kaggle</a>
+        <a href="https://devpost.com/DaoHuuTrong2404" target="_blank" rel="noopener noreferrer">Devpost</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const I18N = {
+        vi: {
+          title: "Đào Hữu Trọng — CV & Portfolio | AI, Agentic Systems & Automation",
+          nav_skills: "Kỹ năng",
+          nav_projects: "Dự án",
+          nav_results: "Thành tích",
+          nav_edu: "Học vấn",
+          eyebrow: "Hồ sơ ứng tuyển · Remote Việt Nam & Quốc tế",
+          name: "Đào Hữu Trọng",
+          role: "Sinh viên Trí tuệ Nhân tạo (CTU, K52) · AI/ML, Agentic Systems & Automation",
+          lead: "Xây dựng hệ thống AI có kiểm chứng thực nghiệm, pipeline Hybrid RAG chống bịa thông tin, tường lửa bảo mật cho tác tử AI và công cụ tự động hóa Python/TypeScript. Duy trì 36+ kho mã nguồn mở (MIT / Apache-2.0) cùng thứ hạng quốc tế trên DrivenData, Kaggle, Zindi và Diagrid.",
+          dl_vi: "Tải CV (VI PDF)",
+          dl_en: "Tải CV (EN PDF)",
+          copy: "Sao chép",
+          copied: "Đã chép",
+          fact_loc_k: "Địa điểm",
+          fact_loc_v: "Cần Thơ, Việt Nam (Remote)",
+          fact_edu_k: "Trường",
+          fact_edu_v: "Đại học Cần Thơ · AI K52",
+          fact_os_k: "Mã nguồn mở",
+          fact_hack_k: "Hackathons",
+          skills_h: "Kỹ năng kỹ thuật",
+          skills_n: "Tập trung vào các công nghệ đã có mã nguồn và kiểm chứng chạy thực tế.",
+          sk1_t: "Ngôn ngữ lập trình",
+          sk2_t: "AI / ML & Agentic Systems",
+          sk3_t: "Web, Tự động hóa & Dữ liệu",
+          sk4_t: "Kiểm chứng & Bảo mật",
+          proj_h: "Dự án tiêu biểu",
+          proj_n: "8 dự án công khai chọn lọc kèm mã nguồn và bản demo trực tuyến.",
+          f_all: "Tất cả (8)",
+          f_ai: "AI & RAG",
+          f_sec: "Agent Security",
+          f_sys: "Systems & RTOS",
+          f_auto: "Automation & Web",
+          p1_d: "Chuyển website thành endpoint Agentic Web MVP 0.3 với manifest ký số Ed25519 (RFC 8785), lọc prompt-injection/replay, DLP guard (sly_data) và cầu nối W3C WebMCP.",
+          p2_d: "Hệ thống RAG tư vấn năng lượng đô thị (≤3B open-weights) cho IEEE × UNDP GenAI for Good Cities: tìm kiếm lai BM25 + dense RRF, tính hoàn vốn xác định và citation abstention.",
+          p3_d: "Tường lửa lọc PII/Luhn phía client trước khi gửi prompt: khóa cứng chế độ nội bộ (Chrome Gemini Nano) khi nhạy cảm hoặc mất mạng, chỉ ẩn danh và định tuyến truy vấn khó lên cloud.",
+          p4_d: "Ứng dụng Atlassian Forge & Rovo Agent (Codegeist 2026) nối Jira, Confluence ADR, Teamwork Graph và diff Bitbucket Cloud thành điểm rủi ro PR 0–100 (PASS / WARN / BLOCK).",
+          p5_d: "Bộ phát hiện bất thường TinyML MLP số nguyên Q1.15 không cấp phát heap, gói tin CRC-16 CCITT và bộ kiểm toán RTA (đã kiểm chứng trên mô phỏng POSIX host; phần cứng QNX gốc chưa kiểm chứng trực tiếp).",
+          p6_d: "Máy ảo COBOL-85 số học chính xác Decimal/BigInt (EBCDIC CP037, COMP-3), biên dịch luồng điều khiển sang đặc tả EARS và Python với 17/17 test và 196/196 parity vectors.",
+          p7_d: "Kho tổng hợp 87 agent skills (chuẩn SKILL.md) về AI Engineering, TDD, kiểm thử và phân tích dữ liệu, kèm hướng dẫn tiếng Việt và công cụ cài đặt 1 lệnh.",
+          p8_d: "Pipeline học máy âm học chống rò rỉ GroupKFold (WavLM, Whisper, Wav2Vec2) trên 24.518 mẫu giọng nói trẻ em cho bài toán đánh giá độ trôi chảy (DrivenData / MIT).",
+          res_h: "Thành tích AI/ML & Chương trình",
+          res_n: "Các cuộc thi đang diễn ra ghi nhận theo bảng công khai ngày 27/11/2026.",
+          th_ev: "Cuộc thi / Chương trình",
+          th_st: "Thứ hạng / Kết quả",
+          th_sc: "Điểm",
+          th_nt: "Ghi chú kỹ thuật",
+          r1_n: "Durable workflows với Dapr & Diagrid (12/2026).",
+          r2_s: "Được tuyển chọn",
+          r2_n: "Online Bootcamp (12/2026).",
+          r3_n: "GroupKFold WavLM / Whisper / Wav2Vec2 (24.518 mẫu).",
+          r4_n: "0 / 409.600 lỗi kiểm chứng 4-salt.",
+          r5_n: "100/100 độ chính xác, 92,68% hiệu quả token.",
+          r6_n: "UrbanPulse-3B hybrid RAG & citation abstention.",
+          edu_h: "Học vấn",
+          edu_title: "Đại học Cần Thơ (Can Tho University — CTU)",
+          edu_desc: "Cử nhân Trí tuệ Nhân tạo (Khóa K52) · Cần Thơ, Việt Nam · Sáng lập DTrong Lab (dtronglab.me)",
+          edu_status: "Đang theo học · Sẵn sàng Remote",
+          contact_note: "Số điện thoại cá nhân được cung cấp riêng qua email hoặc LinkedIn khi trao đổi phỏng vấn. Liên hệ công việc: contact@dtronglab.me · huutrong748@gmail.com."
+        },
+        en: {
+          title: "Dao Huu Trong — CV & Portfolio | AI, Agentic Systems & Automation",
+          nav_skills: "Skills",
+          nav_projects: "Projects",
+          nav_results: "Results",
+          nav_edu: "Education",
+          eyebrow: "Application Profile · Remote Vietnam & Worldwide",
+          name: "Dao Huu Trong",
+          role: "AI Undergraduate (CTU, Cohort K52) · AI/ML, Agentic Systems & Automation",
+          lead: "Building verification-first AI systems, grounded Hybrid RAG pipelines, prompt-injection firewalls for AI agents, and Python/TypeScript automation tools. Maintaining 36+ open-source repositories (MIT / Apache-2.0) backed by verified standings on DrivenData, Kaggle, Zindi, and Diagrid.",
+          dl_vi: "Download CV (VI PDF)",
+          dl_en: "Download CV (EN PDF)",
+          copy: "Copy",
+          copied: "Copied",
+          fact_loc_k: "Location",
+          fact_loc_v: "Can Tho, Vietnam (Remote)",
+          fact_edu_k: "University",
+          fact_edu_v: "Can Tho University · AI K52",
+          fact_os_k: "Open Source",
+          fact_hack_k: "Hackathons",
+          skills_h: "Technical Skills",
+          skills_n: "Focused on technologies backed by public code and verified execution.",
+          sk1_t: "Languages",
+          sk2_t: "AI / ML & Agentic Systems",
+          sk3_t: "Web, Automation & Data",
+          sk4_t: "Verification & Security",
+          proj_h: "Selected Projects",
+          proj_n: "8 curated public repositories with source links and live demos.",
+          f_all: "All (8)",
+          f_ai: "AI & RAG",
+          f_sec: "Agent Security",
+          f_sys: "Systems & RTOS",
+          f_auto: "Automation & Web",
+          p1_d: "Turns websites into Agentic Web MVP 0.3 endpoints with RFC 8785 Ed25519-signed manifests, replay/prompt-injection guards, private sly_data DLP, and a W3C WebMCP bridge.",
+          p2_d: "Open-weight (≤3B) municipal energy advisory RAG built for IEEE × UNDP GenAI for Good Cities: hybrid BM25 + dense RRF, deterministic payback math, and citation abstention.",
+          p3_d: "Client-side pre-egress PII/Luhn firewall: locks sensitive or offline prompts to local Chrome Gemini Nano and escalates only redacted complex queries to Firebase AI Logic.",
+          p4_d: "Atlassian Forge & Rovo Agent app (Codegeist 2026) connecting Jira, Confluence ADRs, Teamwork Graph, and Bitbucket Cloud PR diffs into a 0–100 blast-radius score (PASS / WARN / BLOCK).",
+          p5_d: "Zero-heap Q1.15 integer TinyML anomaly detector, CRC-16 CCITT telemetry packets, and fixed-point RTA auditor (verified on POSIX host sim; native QNX hardware IPC unverified).",
+          p6_d: "Exact Decimal/BigInt COBOL-85 VM (EBCDIC CP037, COMP-3) compiling control flow into formal EARS specs and Python with 17/17 tests and 196/196 parity vectors.",
+          p7_d: "Curated hub of 87 SKILL.md agent skills covering AI engineering, TDD, testing, and data workflows, with a Vietnamese guide and 1-command installer.",
+          p8_d: "Leak-free GroupKFold acoustic modeling pipeline (WavLM, Whisper, Wav2Vec2) across 24,518 child-speech clips for oral reading fluency assessment (DrivenData / MIT).",
+          res_h: "Competitive ML & Programs",
+          res_n: "Ongoing competition ranks reflect public leaderboard snapshots on Nov 27, 2026.",
+          th_ev: "Competition / Program",
+          th_st: "Standing / Outcome",
+          th_sc: "Score",
+          th_nt: "Technical Note",
+          r1_n: "Durable workflows with Dapr & Diagrid (Dec 2026).",
+          r2_s: "Selected Participant",
+          r2_n: "Online Bootcamp (Dec 2026).",
+          r3_n: "GroupKFold WavLM / Whisper / Wav2Vec2 (24,518 clips).",
+          r4_n: "0 / 409,600 4-salt verifier errors.",
+          r5_n: "100/100 accuracy, 92.68% token efficiency.",
+          r6_n: "UrbanPulse-3B hybrid RAG & citation abstention.",
+          edu_h: "Education",
+          edu_title: "Can Tho University (CTU)",
+          edu_desc: "B.S. in Artificial Intelligence (Cohort K52) · Can Tho, Vietnam · Founder of DTrong Lab (dtronglab.me)",
+          edu_status: "Undergraduate · Open to Remote",
+          contact_note: "Phone number available upon request via email or LinkedIn during interviews. Contact: contact@dtronglab.me · huutrong748@gmail.com."
+        }
+      };
+
+      let currentLang = "vi";
+      const params = new URLSearchParams(window.location.search);
+      const qLang = params.get("lang");
+      if (qLang === "en" || qLang === "vi") {
+        currentLang = qLang;
+      } else {
+        try {
+          const saved = localStorage.getItem("dtrong_cv_lang");
+          if (saved === "en" || saved === "vi") currentLang = saved;
+        } catch (e) {}
+      }
+
+      function applyLang(lang) {
+        currentLang = lang;
+        const dict = I18N[lang];
+        document.documentElement.lang = lang;
+        document.title = dict.title;
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key]) el.textContent = dict[key];
+        });
+        document.querySelectorAll("[data-lang-btn]").forEach((btn) => {
+          btn.setAttribute("aria-pressed", btn.getAttribute("data-lang-btn") === lang ? "true" : "false");
+        });
+        const copyBtn = document.getElementById("copy-email");
+        if (copyBtn && copyBtn.getAttribute("data-copied") !== "true") {
+          document.getElementById("copy-label").textContent = dict.copy;
+        }
+        try { localStorage.setItem("dtrong_cv_lang", lang); } catch (e) {}
+      }
+
+      document.querySelectorAll("[data-lang-btn]").forEach((btn) => {
+        btn.addEventListener("click", () => applyLang(btn.getAttribute("data-lang-btn")));
+      });
+
+      document.querySelectorAll(".chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          const filter = chip.getAttribute("data-filter");
+          document.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", c === chip ? "true" : "false"));
+          document.querySelectorAll(".project-card").forEach((card) => {
+            const cats = (card.getAttribute("data-category") || "").split(/\s+/);
+            card.hidden = filter !== "all" && !cats.includes(filter);
+          });
+        });
+      });
+
+      const copyBtn = document.getElementById("copy-email");
+      const copyLabel = document.getElementById("copy-label");
+      if (copyBtn) {
+        copyBtn.addEventListener("click", async () => {
+          const value = copyBtn.getAttribute("data-copy");
+          try {
+            await navigator.clipboard.writeText(value);
+          } catch (e) {
+            const ta = document.createElement("textarea");
+            ta.value = value;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            ta.remove();
+          }
+          copyBtn.setAttribute("data-copied", "true");
+          copyLabel.textContent = I18N[currentLang].copied;
+          setTimeout(() => {
+            copyBtn.removeAttribute("data-copied");
+            copyLabel.textContent = I18N[currentLang].copy;
+          }, 1800);
+        });
+      }
+
+      applyLang(currentLang);
+    })();
+  </script>
+</body>
+</html>
