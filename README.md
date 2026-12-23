@@ -4,7 +4,7 @@ Static website for **DTrong Lab**, an independent applied AI and systems researc
 
 - Contact: `contact@dtronglab.me`
 - GitHub: https://github.com/DaoHuuTrong2404
-- LinkedIn: https://www.linkedin.com/in/tr%E1%BB%8Dng-h%E1%BB%AFu-00abb8449/
+- LinkedIn: https://www.linkedin.com/in/daohuutrong2404/
 - Hosting: GitHub Pages (zero build step, zero runtime dependencies)
 
 ## Custom Domain DNS (Cloudflare — DNS only / grey cloud)
